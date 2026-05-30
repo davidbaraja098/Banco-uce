@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="ProyectoBancoEjecutable">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ProyectoBancoEjecutable_Java26_SinErrores/ProyectoBancoEjecutable/ProyectoBanco_Herencia_Orden.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ProyectoBancoEjecutable_Java26_SinErrores/ProyectoBancoEjecutable/ProyectoBancoEjecutable.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
